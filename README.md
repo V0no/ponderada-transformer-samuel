@@ -58,15 +58,3 @@ OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python -m jupyter not
 | `resultados.json` | Métricas geradas pelo notebook. |
 | `testes/` | Suíte de testes fornecida. |
 | `caderno-ajustado.html` | Caderno fornecido para preenchimento no navegador e exportação como PDF. |
-
-## Caderno e entrega
-
-Abra `caderno-ajustado.html` no navegador e preencha o caderno conforme as instruções do enunciado.
-Use os valores do `resultados.json` da última execução entregue. As respostas ficam salvas no navegador;
-use sempre o mesmo computador e navegador durante o preenchimento.
-
-Ao terminar, clique em **Baixar PDF**, escolha **Salvar como PDF** e salve o arquivo como `caderno.pdf`
-na raiz do projeto. Esse PDF permanece pendente.
-
-A entrega é o link do repositório no GitHub com `modelo.py`, `analise.py`, `ponderada.ipynb` executado
-com as saídas, `resultados.json`, `caderno.pdf` e este README preenchido.
